@@ -63,6 +63,19 @@ html,body{overflow-x:clip}
 .cinta div{display:flex;gap:3rem;width:max-content;animation:cinta 32s linear infinite;font-family:Fraunces,serif;font-style:italic;font-size:clamp(1.4rem,3vw,2.2rem);color:var(--arena);white-space:nowrap}
 .cinta span::after{content:"✦";font-style:normal;color:var(--terra);margin-left:3rem;font-size:.8em}
 @keyframes cinta{to{transform:translateX(-50%)}}
+/* Fran */
+.fran{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.fran-g{display:grid;grid-template-columns:.95fr 1.05fr;gap:5rem;align-items:center}
+.fran-fotos{position:relative;padding:0 3rem 4rem 0}
+.fran-fotos .f1{border-radius:260px 260px 18px 18px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 90px rgba(0,0,0,.55)}
+.fran-fotos .f1 img{width:100%;height:100%;object-fit:cover;object-position:50% 8%}
+.fran-fotos .f2{position:absolute;right:0;bottom:0;width:44%;aspect-ratio:3/4;border-radius:16px;overflow:hidden;border:6px solid var(--bg2);box-shadow:0 25px 60px rgba(0,0,0,.55)}
+.fran-fotos .f2 img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.firma-f{position:absolute;left:-.5rem;bottom:.5rem;font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:clamp(3.5rem,7vw,6rem);color:var(--terra2);line-height:1;transform:rotate(-6deg);text-shadow:0 6px 24px rgba(0,0,0,.6)}
+.fran h2{margin-bottom:1.6rem}.fran-datos{display:flex;gap:2.4rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--li)}
+.fran-datos b{display:block;font-family:Fraunces,serif;font-weight:300;font-size:2rem;line-height:1;color:var(--arena)}
+.fran-datos span{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tx2)}
+@media (max-width:900px){.fran-g{grid-template-columns:minmax(0,1fr);gap:2.4rem}.fran-fotos{padding:0 1.5rem 3rem 0}}
 /* especialidades en lista */
 .lista{margin-top:3.4rem;border-top:1px solid var(--li)}
 .fila{display:grid;grid-template-columns:5rem 1fr 1.1fr auto;gap:2rem;align-items:center;padding:2rem 0;border-bottom:1px solid var(--li);position:relative;transition:padding .4s}
@@ -161,7 +174,7 @@ footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;d
 
 <header id="cab">
   <div class="marca">Algo pasa con <i>Fran</i></div>
-  <nav><a href="#color">Color</a><a href="#trabajos">Trabajos</a><a href="#spa">Spa capilar</a><a href="#contacto">Contacto</a></nav>
+  <nav><a href="#fran">Fran</a><a href="#color">Color</a><a href="#trabajos">Trabajos</a><a href="#spa">Spa capilar</a><a href="#contacto">Contacto</a></nav>
   <a class="bt bt-t" href="#cita" style="min-height:42px;padding:.6rem 1.2rem">Pedir cita</a>
 </header>
 
@@ -183,6 +196,24 @@ footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;d
 </section>
 
 <div class="cinta" aria-hidden="true"><div><span>Melting</span><span>Bronde</span><span>Balayage</span><span>Rubios</span><span>Spa capilar</span><span>Keratina</span><span>Novias</span><span>Melting</span><span>Bronde</span><span>Balayage</span><span>Rubios</span><span>Spa capilar</span><span>Keratina</span><span>Novias</span></div></div>
+
+<section id="fran" class="fran">
+  <div class="wrap fran-g">
+    <div class="fran-fotos rv">
+      <figure class="f1"><img src="img/fran-trabajando.jpg" alt="Fran trabajando un rubio con capas en su salón de Andújar" loading="lazy"></figure>
+      <figure class="f2"><img src="img/fran-manos.jpg" alt="Fran dando forma a una melena con balayage miel" loading="lazy"></figure>
+      <span class="firma-f">Fran</span>
+    </div>
+    <div>
+      <div class="kick rv">Conoce a Fran</div>
+      <h2 class="rv">Detrás del nombre, <em>unas manos</em></h2>
+      <p class="lead rv">«Algo pasa con Fran» es un salón con nombre propio: el de Fran. Aquí el color se trabaja mirando primero el cabello y buscando ese cambio que se nota al salir por la puerta.</p>
+      <p class="lead rv" style="margin-top:1rem">Con su equipo se ha especializado en técnicas de coloración, en el spa capilar y en novias, siempre con Kérastase y BlondMe. Si vienes con una idea, te dice con sinceridad qué es posible para tu pelo.</p>
+      <div class="fran-datos rv"><div><b>Color</b><span>su especialidad</span></div><div><b>11 mil</b><span>le siguen en Instagram</span></div><div><b>4,7★</b><span>en Google</span></div></div>
+      <a class="bt bt-l rv" href="#cita" style="margin-top:2rem">Pide cita con Fran <span class="fl">→</span></a>
+    </div>
+  </div>
+</section>
 
 <section id="color">
   <div class="wrap">
