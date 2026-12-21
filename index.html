@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Algo Pasa Con Fran · Coloración y spa capilar en Andújar (boceto)</title>
+<title>Algo Pasa Con Fran · Peluquería y spa capilar en Andújar</title>
+<script>/* BOCETO=true mientras se enseña; en producción poner false (quita la etiqueta y «(boceto)» del título) */
+var BOCETO=true;if(BOCETO){document.title+=" (boceto)";document.documentElement.classList.add("boceto")}</script>
 <meta name="description" content="Boceto de la nueva web de Algo Pasa Con Fran, salón y spa capilar en Andújar (Jaén). Especialistas en coloración. Cita al 953 51 22 56.">
 <meta name="theme-color" content="#171412">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,9 +16,11 @@
 {"@context":"https://schema.org","@type":"HairSalon","name":"Algo Pasa Con Fran · Salón y Spa Capilar","telephone":"+34953512256","address":{"@type":"PostalAddress","streetAddress":"Calle Ollerías 2","postalCode":"23740","addressLocality":"Andújar","addressRegion":"Jaén","addressCountry":"ES"},"sameAs":["https://www.instagram.com/algopasaconfransalon/"]}
 </script>
 <style>
-:root{--bg:#171412;--bg2:#211c19;--tx:#f1e8de;--tx2:#b9aa9b;--terra:#d0764a;--terra2:#e89a70;--arena:#e7d6c2;--li:rgba(231,214,194,.14)}
+:root{--bg:#171412;--bg2:#211c19;--tx:#f1e8de;--tx2:#d6c8b9;--terra:#d0764a;--terra2:#e89a70;--arena:#e7d6c2;--li:rgba(231,214,194,.14)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+section[id]{scroll-margin-top:92px}
 body{background:var(--bg);color:var(--tx);font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden}
 a{color:inherit}
 img{display:block;max-width:100%}
@@ -26,10 +30,11 @@ h2{font-size:clamp(2.6rem,6.5vw,5.4rem)}
 h2 em,h1 em{font-style:italic;color:var(--terra2)}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(1.2rem,5vw,3rem)}
 section{padding:clamp(4.5rem,10vw,8rem) 0}
-.kick{display:inline-flex;align-items:center;gap:.7rem;font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--terra2);margin-bottom:1.4rem}
+.kick{display:inline-flex;align-items:center;gap:.7rem;font-size:.8rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--terra2);margin-bottom:1.4rem}
 .kick::before{content:"";width:28px;height:1px;background:var(--terra2)}
-.lead{color:var(--tx2);max-width:36rem;font-size:1.05rem}
-.aviso{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;background:rgba(23,20,18,.88);border:1px solid var(--li);backdrop-filter:blur(8px);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:.45rem .9rem;border-radius:99px;color:var(--tx2);white-space:nowrap}
+.lead{color:var(--tx2);max-width:36rem;font-size:1.08rem}
+.aviso{display:none}
+.boceto .aviso{display:block;font-family:Manrope,sans-serif;font-size:.62rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra2);line-height:1;margin-top:.3rem}
 /* cabecera */
 header{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:1.1rem clamp(1.2rem,4vw,2.6rem);transition:background .3s}
 header.solida{background:rgba(23,20,18,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--li)}
@@ -49,7 +54,7 @@ nav a{text-decoration:none;color:var(--tx2)}nav a:hover{color:var(--tx)}
 .hero .acc{display:flex;gap:.8rem;flex-wrap:wrap}
 .datos{display:flex;gap:2.2rem;margin-top:2.6rem;flex-wrap:wrap}
 .datos b{display:block;font-family:Fraunces,serif;font-weight:300;font-size:2.2rem;line-height:1;color:var(--arena)}
-.datos span{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tx2)}
+.datos span{font-size:.84rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tx2)}
 .collage{position:relative;height:min(78vh,720px)}
 .collage figure{position:absolute;overflow:hidden;border-radius:18px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
 .collage img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
@@ -74,18 +79,18 @@ html,body{overflow-x:clip}
 .firma-f{position:absolute;left:-.5rem;bottom:.5rem;font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:clamp(3.5rem,7vw,6rem);color:var(--terra2);line-height:1;transform:rotate(-6deg);text-shadow:0 6px 24px rgba(0,0,0,.6)}
 .fran h2{margin-bottom:1.6rem}.fran-datos{display:flex;gap:2.4rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--li)}
 .fran-datos b{display:block;font-family:Fraunces,serif;font-weight:300;font-size:2rem;line-height:1;color:var(--arena)}
-.fran-datos span{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tx2)}
+.fran-datos span{font-size:.84rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tx2)}
 @media (max-width:900px){.fran-g{grid-template-columns:minmax(0,1fr);gap:2.4rem}.fran-fotos{padding:0 1.5rem 3rem 0}}
 /* especialidades en lista */
 .lista{margin-top:3.4rem;border-top:1px solid var(--li)}
 .fila{display:grid;grid-template-columns:5rem 1fr 1.1fr auto;gap:2rem;align-items:center;padding:2rem 0;border-bottom:1px solid var(--li);position:relative;transition:padding .4s}
 .fila .n{font-family:Fraunces,serif;font-style:italic;color:var(--terra2);font-size:1.3rem}
 .fila h3{font-size:clamp(1.9rem,3.6vw,3rem)}
-.fila p{color:var(--tx2);font-size:.97rem}
+.fila p{color:var(--tx2);font-size:1.04rem}
 .fila .mini{width:110px;height:130px;border-radius:12px;overflow:hidden;opacity:.85;transition:transform .5s,opacity .5s}
 .fila .mini img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
 .fila:hover{padding-left:1rem}.fila:hover .mini{transform:rotate(-4deg) scale(1.08);opacity:1}
-.nota-precio{margin-top:1.6rem;color:var(--tx2);font-size:.9rem}
+.nota-precio{margin-top:1.6rem;color:var(--arena);font-size:1.02rem}
 .marcas{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
 .marcas span{border:1px solid var(--li);border-radius:99px;padding:.5rem 1.1rem;font-size:.82rem;letter-spacing:.08em;color:var(--arena)}
 /* galería mosaico */
@@ -97,14 +102,23 @@ html,body{overflow-x:clip}
 .mosaico figure{aspect-ratio:3/4;border-radius:14px;overflow:hidden;position:relative}
 .mosaico img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;transition:transform .8s}
 .mosaico figure:hover img{transform:scale(1.05)}
-.mosaico figcaption{position:absolute;left:.8rem;bottom:.8rem;background:rgba(23,20,18,.75);backdrop-filter:blur(6px);padding:.3rem .75rem;border-radius:99px;font-size:.76rem;font-weight:600;letter-spacing:.06em}
+.mosaico figcaption{pointer-events:none;position:absolute;left:.8rem;bottom:.8rem;background:rgba(23,20,18,.75);backdrop-filter:blur(6px);padding:.35rem .8rem;border-radius:99px;font-size:.84rem;font-weight:600;letter-spacing:.06em}
 .mosaico figure[hidden]{display:none}
-.ig{margin-top:1.4rem;color:var(--tx2);font-size:.92rem}
+.mosaico .ab{all:unset;display:block;width:100%;height:100%;cursor:zoom-in}
+.mosaico .ab:focus-visible{outline:2px solid var(--terra2);outline-offset:-4px}
+.lb{margin:auto;border:0;padding:0;background:transparent;color:var(--tx);max-width:min(92vw,640px);overflow:visible}
+.lb::backdrop{background:rgba(12,10,9,.9);backdrop-filter:blur(6px)}
+.lb img{width:100%;max-height:78vh;object-fit:contain;border-radius:14px}
+.lb-pie{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1rem;font-size:1rem}
+.lb-pie a{color:var(--terra2);font-weight:700;text-decoration:none}
+.lb-x{position:absolute;top:-3.2rem;right:0;width:44px;height:44px;border-radius:50%;border:1px solid var(--li);background:var(--bg);color:var(--tx);font-size:1.6rem;cursor:pointer}
+.ig{margin-top:1.4rem;color:var(--tx2);font-size:1rem}
 /* spa: bloque claro */
 .spa{background:var(--arena);color:#211915}
 .spa .kick{color:#8c3f1d}.spa .kick::before{background:#8c3f1d}
 .spa h2 em{color:#a24a22}
-.spa .lead{color:#57483d}
+.spa .lead{color:#3d3029}
+.spa li{font-size:1.04rem;color:#2a201b}
 .spa-g{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center}
 .spa-foto{border-radius:220px 220px 18px 18px;overflow:hidden;aspect-ratio:4/5}
 .spa-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
@@ -116,45 +130,37 @@ html,body{overflow-x:clip}
 .opi{text-align:center}
 .opi .est{color:var(--terra2);letter-spacing:.3em;font-size:1.1rem}
 .cita-g{font-family:Fraunces,serif;font-weight:300;font-style:italic;font-size:clamp(2rem,4.6vw,3.8rem);line-height:1.15;max-width:56rem;margin:1.6rem auto 1.4rem;min-height:2.4em;transition:opacity .5s}
-.quien{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--tx2)}
+.quien{font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;color:var(--arena)}
 .puntos{display:flex;gap:.6rem;justify-content:center;margin-top:1.8rem}
 .puntos button{width:44px;height:44px;border:0;background:transparent;cursor:pointer;display:grid;place-items:center}
 .puntos button::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--li);transition:.3s}
 .puntos button[aria-current=true]::before{background:var(--terra2);width:28px;border-radius:99px}
-.google{display:inline-flex;gap:.8rem;align-items:center;margin-top:2.4rem;border:1px solid var(--li);border-radius:99px;padding:.6rem 1.2rem;font-size:.88rem;color:var(--tx2);text-decoration:none}
+.google{display:inline-flex;gap:.8rem;align-items:center;margin-top:2.4rem;border:1px solid var(--li);border-radius:99px;padding:.6rem 1.2rem;font-size:.98rem;color:var(--tx);text-decoration:none}
 .google b{font-family:Fraunces,serif;font-weight:500;font-size:1.3rem;color:var(--arena)}
 /* cita */
 .cita-sec{background:var(--bg2)}
 .cita-g2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:4rem;align-items:start}
 .panel{min-width:0;background:var(--bg);border:1px solid var(--li);border-radius:22px;padding:clamp(1.2rem,3vw,2.2rem)}
-.paso{padding:1.2rem 0;border-bottom:1px solid var(--li)}
-.paso:last-child{border-bottom:0}
-.paso h3{font-family:Manrope,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--terra2);margin-bottom:.9rem}
-.op{display:flex;flex-wrap:wrap;gap:.5rem}
-.op button{font:inherit;font-size:.9rem;border:1px solid var(--li);background:transparent;color:var(--tx);padding:.6rem 1rem;border-radius:99px;cursor:pointer;min-height:44px}
-.op button:hover{border-color:var(--tx2)}
-.op button[aria-checked=true],.op button[aria-pressed=true]{background:var(--terra);border-color:var(--terra);color:#1a120d;font-weight:600}
-.dias{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.4rem;scrollbar-width:thin;scrollbar-color:var(--terra) transparent}
-.dias button{flex:none;width:64px;min-height:76px;border:1px solid var(--li);border-radius:14px;background:transparent;color:var(--tx);cursor:pointer;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
-.dias button small{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tx2)}
-.dias button b{font-family:Fraunces,serif;font-weight:400;font-size:1.6rem}
-.dias button[aria-pressed=true]{background:var(--arena);color:var(--bg);border-color:var(--arena)}
-.dias button[aria-pressed=true] small{color:#57483d}
-.panel input{width:100%;margin-top:.2rem;padding:.8rem 1rem;border-radius:12px;border:1px solid var(--li);background:transparent;color:var(--tx);font:inherit}
-.res-c{font-family:Fraunces,serif;font-weight:300;font-size:1.4rem;margin:1.2rem 0;line-height:1.3}
-#c-enviar{width:100%;justify-content:center}
-#c-enviar[aria-disabled=true]{opacity:.4;pointer-events:none}
-.pnota{font-size:.82rem;color:var(--tx2);margin-top:.8rem}
+.llamar{text-align:left}
+.pl-k{font-size:.8rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--terra2)}
+.tel-c{display:block;font-family:Fraunces,serif;font-weight:300;font-size:clamp(2.6rem,5.6vw,4.2rem);line-height:1;letter-spacing:-.02em;text-decoration:none;margin:.8rem 0 1.6rem}
+.tel-c:hover{color:var(--terra2)}
+.pl-acc{display:flex;gap:.7rem;flex-wrap:wrap}
+.ayuda{list-style:none;margin-top:1.8rem;border-top:1px solid var(--li)}
+.ayuda li{padding:.85rem 0;border-bottom:1px solid var(--li);color:var(--tx2);font-size:1rem}
+.ayuda li:last-child{border-bottom:0}
+.pend{display:none}.boceto .pend{display:inline;border:1px dashed var(--terra);padding:1px 6px;font-size:.9em;color:var(--terra2)}
+.boceto .prod{display:none}
 /* contacto */
 .tel{font-family:Fraunces,serif;font-weight:300;font-size:clamp(3rem,10vw,8rem);line-height:1;text-decoration:none;display:block;margin:1rem 0 2rem;letter-spacing:-.03em}
 .tel:hover{color:var(--terra2)}
 .cont{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;border-top:1px solid var(--li);padding-top:2rem}
 .cont h3{font-family:Manrope,sans-serif;font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--terra2);margin-bottom:.6rem}
 .cont p{color:var(--tx2)}
-.pend{border:1px dashed var(--terra);padding:1px 6px;font-size:.9em}
-footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--tx2)}
+
+footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.95rem;color:var(--tx2)}
 :focus-visible{outline:2px solid var(--terra2);outline-offset:3px}
-.rv{opacity:0;transform:translateY(36px)}
+/* el contenido se ve siempre; solo se anima si hay JS y movimiento permitido */
 @media (max-width:900px){
   nav{display:none}
   .hero{grid-template-columns:1fr;padding-top:5.5rem;gap:2rem}
@@ -166,14 +172,13 @@ footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;d
   .spa-g,.cita-g2,.cont{grid-template-columns:minmax(0,1fr)}.mosaico{grid-template-columns:1fr 1fr;gap:.6rem}
   .spa-g{gap:2.4rem}
 }
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.cinta div{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.cinta div{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="aviso">Boceto de presentación · no publicado</div>
 
 <header id="cab">
-  <div class="marca">Algo pasa con <i>Fran</i></div>
+  <div class="marca">Algo pasa con <i>Fran</i><span class="aviso">Boceto · no publicado</span></div>
   <nav><a href="#fran">Fran</a><a href="#color">Color</a><a href="#trabajos">Trabajos</a><a href="#spa">Spa capilar</a><a href="#contacto">Contacto</a></nav>
   <a class="bt bt-t" href="#cita" style="min-height:42px;padding:.6rem 1.2rem">Pedir cita</a>
 </header>
@@ -189,8 +194,8 @@ footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;d
   </div>
   <div class="collage">
     <figure class="c1"><img src="img/portada.jpg" alt="Balayage castaño con ondas hecho en el salón" width="480" height="640"></figure>
-    <figure class="c2"><img src="img/rubio.jpg" alt="Rubio luminoso con capas" width="360" height="640"></figure>
-    <figure class="c3"><img src="img/salon.jpg" alt="Interior del salón con pared terracota" width="360" height="640" style="object-position:50% 55%"></figure>
+    <figure class="c2"><img src="img/rubio-calido.jpg" alt="Rubio cálido con ondas suaves hecho en el salón" width="360" height="640"></figure>
+    <figure class="c3"><img src="img/mechas.jpg" alt="Melena con raíz difuminada y ondas" width="360" height="640" style="object-position:50% 30%"></figure>
     <div class="sello">Color<br>con<br>carácter</div>
   </div>
 </section>
@@ -220,11 +225,11 @@ footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;d
     <div class="kick rv">Especialidades</div>
     <h2 class="rv">El color <em>es lo nuestro</em></h2>
     <div class="lista">
-      <div class="fila rv"><span class="n">01</span><h3>Melting cálido</h3><p>Transiciones suaves de color, sin cortes, que crecen con naturalidad.</p><div class="mini"><img src="img/melting.jpg" alt="Melting castaño a caramelo" loading="lazy"></div></div>
-      <div class="fila rv"><span class="n">02</span><h3>Bronde</h3><p>El punto justo entre rubio y castaño, a medida de tu piel y tu estilo.</p><div class="mini"><img src="img/bronde.jpg" alt="Bronde con reflejos dorados" loading="lazy"></div></div>
-      <div class="fila rv"><span class="n">03</span><h3>Rubios y balayage</h3><p>Luz donde la quieres, con BlondMe para cuidar la fibra mientras aclaramos.</p><div class="mini"><img src="img/rubio-ondas.jpg" alt="Rubio miel con ondas" loading="lazy"></div></div>
-      <div class="fila rv"><span class="n">04</span><h3>Rizos y keratina</h3><p>Rizos definidos o alisado de keratina: forma y brillo según lo que pida tu pelo.</p><div class="mini"><img src="img/rizos.jpg" alt="Rizos definidos" loading="lazy"></div></div>
-      <div class="fila rv"><span class="n">05</span><h3>Corte y peinado</h3><p>Corte, lavar y peinar, moldeador y difusor. Y peinados de novia y evento.</p><div class="mini"><img src="img/castano.jpg" alt="Melena castaña larga con brillo" loading="lazy"></div></div>
+      <div class="fila rv" id="s-melting"><span class="n">01</span><h3>Melting cálido</h3><p>Transiciones suaves de color, sin cortes, que crecen con naturalidad.</p><div class="mini"><img src="img/melting.jpg" alt="Melting castaño a caramelo" loading="lazy"></div></div>
+      <div class="fila rv" id="s-bronde"><span class="n">02</span><h3>Bronde</h3><p>El punto justo entre rubio y castaño, a medida de tu piel y tu estilo.</p><div class="mini"><img src="img/bronde.jpg" alt="Bronde con reflejos dorados" loading="lazy"></div></div>
+      <div class="fila rv" id="s-rubios"><span class="n">03</span><h3>Rubios y balayage</h3><p>Luz donde la quieres, con BlondMe para cuidar la fibra mientras aclaramos.</p><div class="mini"><img src="img/bronde-2.jpg" alt="Rubio con reflejos claros y ondas" loading="lazy"></div></div>
+      <div class="fila rv" id="s-rizos"><span class="n">04</span><h3>Rizos y keratina</h3><p>Rizos definidos o alisado de keratina: forma y brillo según lo que pida tu pelo.</p><div class="mini"><img src="img/rizos.jpg" alt="Rizos definidos" loading="lazy"></div></div>
+      <div class="fila rv" id="s-corte"><span class="n">05</span><h3>Corte y peinado</h3><p>Corte, lavar y peinar, moldeador y difusor. Y peinados de novia y evento.</p><div class="mini"><img src="img/castano.jpg" alt="Melena castaña larga con brillo" loading="lazy"></div></div>
     </div>
     <p class="nota-precio rv">El precio depende del diagnóstico de tu cabello: te lo decimos antes de empezar.</p>
     <div class="marcas rv"><span>Kérastase</span><span>BlondMe · Schwarzkopf</span></div>
@@ -235,18 +240,23 @@ footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;d
   <div class="wrap">
     <div class="gal-cab">
       <div><div class="kick rv">Trabajos reales</div><h2 class="rv">Hecho <em>en Andújar</em></h2></div>
-      <div class="chips" role="group" aria-label="Filtrar trabajos"><button aria-pressed="true" data-f="todo">Todo</button><button aria-pressed="false" data-f="rubio">Rubios</button><button aria-pressed="false" data-f="castano">Castaños</button><button aria-pressed="false" data-f="textura">Textura</button></div>
+      <div class="chips" role="group" aria-label="Filtrar trabajos"><button aria-pressed="true" data-f="todo">Todo</button><button aria-pressed="false" data-f="rubio">Rubios</button><button aria-pressed="false" data-f="castano">Castaños</button><button aria-pressed="false" data-f="balayage">Balayage y bronde</button></div>
     </div>
     <div class="mosaico">
-      <figure data-c="castano"><img src="img/melting.jpg" alt="Melting castaño a caramelo" loading="lazy"><figcaption>Melting</figcaption></figure>
-      <figure data-c="rubio"><img src="img/rubio-ondas.jpg" alt="Rubio miel con ondas" loading="lazy"><figcaption>Rubio miel</figcaption></figure>
-      <figure data-c="textura"><img src="img/rizos.jpg" alt="Rizos definidos" loading="lazy"><figcaption>Rizos</figcaption></figure>
-      <figure data-c="castano"><img src="img/mechas.jpg" alt="Mechas con raíz difuminada" loading="lazy"><figcaption>Raíz difuminada</figcaption></figure>
-      <figure data-c="rubio"><img src="img/bronde-2.jpg" alt="Bronde con reflejos claros" loading="lazy"><figcaption>Bronde</figcaption></figure>
-      <figure data-c="rubio"><img src="img/rubio-calido.jpg" alt="Rubio cálido con ondas suaves" loading="lazy"><figcaption>Rubio cálido</figcaption></figure>
-      <figure data-c="castano"><img src="img/castano.jpg" alt="Melena castaña larga" loading="lazy"><figcaption>Castaño brillo</figcaption></figure>
-      <figure data-c="rubio"><img src="img/rubio.jpg" alt="Rubio luminoso con capas" loading="lazy"><figcaption>Rubio luminoso</figcaption></figure>
+      <figure data-c="rubio"><button type="button" class="ab" data-s="s-rubios" data-sn="Rubios y balayage" aria-label="Ampliar: Rubio luminoso"><img src="img/g-rubio-luz.jpg" alt="Rubio luminoso con brillo hecho en el salón" loading="lazy" width="640" height="640"></button><figcaption>Rubio luminoso</figcaption></figure>
+      <figure data-c="balayage"><button type="button" class="ab" data-s="s-bronde" data-sn="Bronde" aria-label="Ampliar: Bronde con ondas"><img src="img/g-bronde.jpg" alt="Bronde con reflejos claros y ondas marcadas" loading="lazy" width="640" height="640"></button><figcaption>Bronde con ondas</figcaption></figure>
+      <figure data-c="castano"><button type="button" class="ab" data-s="s-melting" data-sn="Melting cálido" aria-label="Ampliar: Castaño chocolate"><img src="img/g-chocolate.jpg" alt="Melena castaña chocolate con brillo" loading="lazy" width="640" height="640"></button><figcaption>Castaño chocolate</figcaption></figure>
+      <figure data-c="rubio"><button type="button" class="ab" data-s="s-rubios" data-sn="Rubios y balayage" aria-label="Ampliar: Rubio con ondas"><img src="img/g-rubio-ondas.jpg" alt="Rubio claro con ondas suaves" loading="lazy" width="640" height="640"></button><figcaption>Rubio con ondas</figcaption></figure>
+      <figure data-c="balayage"><button type="button" class="ab" data-s="s-rubios" data-sn="Rubios y balayage" aria-label="Ampliar: Contouring"><img src="img/g-contouring.jpg" alt="Morena con mechones claros alrededor de la cara" loading="lazy" width="640" height="640"></button><figcaption>Contouring</figcaption></figure>
+      <figure data-c="castano"><button type="button" class="ab" data-s="s-corte" data-sn="Corte y peinado" aria-label="Ampliar: Castaño liso"><img src="img/g-castano-liso.jpg" alt="Castaño liso pulido, de perfil" loading="lazy" width="640" height="640"></button><figcaption>Castaño liso</figcaption></figure>
+      <figure data-c="rubio"><button type="button" class="ab" data-s="s-rubios" data-sn="Rubios y balayage" aria-label="Ampliar: Rubio frío"><img src="img/g-rubio-liso.jpg" alt="Rubio frío liso con raíz suave" loading="lazy" width="640" height="640"></button><figcaption>Rubio frío</figcaption></figure>
+      <figure data-c="balayage"><button type="button" class="ab" data-s="s-melting" data-sn="Melting cálido" aria-label="Ampliar: Melting miel"><img src="img/g-babylights.jpg" alt="Castaño con transición a miel y ondas" loading="lazy" width="640" height="640"></button><figcaption>Melting miel</figcaption></figure>
+      <figure data-c="castano"><button type="button" class="ab" data-s="s-corte" data-sn="Corte y peinado" aria-label="Ampliar: Morena"><img src="img/g-morena.jpg" alt="Melena morena con brillo y raya al medio" loading="lazy" width="640" height="640"></button><figcaption>Morena</figcaption></figure>
+      <figure data-c="rubio"><button type="button" class="ab" data-s="s-rubios" data-sn="Rubios y balayage" aria-label="Ampliar: Rubio cálido"><img src="img/g-rubio-calido.jpg" alt="Rubio cálido con ondas, recién terminado" loading="lazy" width="640" height="640"></button><figcaption>Rubio cálido</figcaption></figure>
+      <figure data-c="balayage"><button type="button" class="ab" data-s="s-bronde" data-sn="Bronde" aria-label="Ampliar: Balayage suave"><img src="img/g-balayage.jpg" alt="Balayage suave con flequillo abierto" loading="lazy" width="640" height="640"></button><figcaption>Balayage suave</figcaption></figure>
+      <figure data-c="castano"><button type="button" class="ab" data-s="s-melting" data-sn="Melting cálido" aria-label="Ampliar: Castaño cobrizo"><img src="img/g-cobrizo.jpg" alt="Castaño cobrizo con volumen" loading="lazy" width="640" height="640"></button><figcaption>Castaño cobrizo</figcaption></figure>
     </div>
+    <dialog id="lb" class="lb" aria-label="Foto ampliada"><button type="button" class="lb-x" aria-label="Cerrar">×</button><img id="lb-img" alt=""><div class="lb-pie"><span id="lb-t"></span><a id="lb-s" href="#color">Ver el servicio →</a></div></dialog>
     <p class="ig">Más en Instagram: <a href="https://www.instagram.com/algopasaconfransalon/" target="_blank" rel="noopener">@algopasaconfransalon</a></p>
   </div>
 </section>
@@ -274,7 +284,7 @@ footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;d
     <p class="cita-g" id="cita-g" aria-live="polite">«El trato y profesionalidad es siempre exquisita.»</p>
     <div class="quien" id="quien">María B. · reseña verificada en Treatwell</div>
     <div class="puntos" id="puntos"></div>
-    <a class="google" href="https://www.google.com/maps/search/?api=1&query=Algo+pasa+con+Fran+Sal%C3%B3n+Oller%C3%ADas+2+And%C3%BAjar" target="_blank" rel="noopener"><b>4,7</b> 112 reseñas en Google →</a>
+    <a class="google" href="https://www.google.com/maps?cid=1038649602864793626" target="_blank" rel="noopener"><b>4,7</b> 112 reseñas en Google →</a>
   </div>
 </section>
 
@@ -283,29 +293,31 @@ footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;d
     <div>
       <div class="kick rv">Tu cita</div>
       <h2 class="rv">Pide tu <em>cambio</em></h2>
-      <p class="lead rv">Elige qué quieres, el día y si te viene mejor mañana o tarde. Al llamar te damos la hora exacta.</p>
-      <a class="bt bt-l rv" href="tel:+34953512256" style="margin-top:2rem">953 51 22 56</a>
+      <p class="lead rv">Las citas se dan por teléfono. Cuéntanos qué te quieres hacer y te buscamos hueco con Fran o con su equipo.</p>
+      <p class="lead rv" style="margin-top:1rem">¿El precio? Depende del diagnóstico de tu cabello: te lo decimos antes de empezar.</p>
     </div>
-    <div class="panel rv">
-      <div class="paso"><h3>1 · Servicio</h3><div class="op" id="c-serv" role="radiogroup" aria-label="Servicio"></div></div>
-      <div class="paso"><h3>2 · Día</h3><div class="dias" id="c-dias" aria-label="Día"></div></div>
-      <div class="paso"><h3>3 · Franja</h3><div class="op" id="c-fr"></div></div>
-      <div class="paso"><h3>4 · Tu nombre</h3><input id="c-nombre" type="text" autocomplete="given-name" maxlength="60" aria-label="Nombre">
-        <div class="res-c" id="c-res" aria-live="polite">Elige servicio, día y franja.</div>
-        <a class="bt bt-t" id="c-enviar" href="#cita" aria-disabled="true">Llamar para confirmar</a>
-        <p class="pnota">Horario del salón pendiente de confirmar. El precio, tras el diagnóstico.</p>
+    <div class="panel llamar rv">
+      <p class="pl-k">Llama al salón</p>
+      <a class="tel-c" href="tel:+34953512256" data-ev="cita_llamada">953 51 22 56</a>
+      <div class="pl-acc">
+        <a class="bt bt-t" href="tel:+34953512256" data-ev="cita_llamada">Llamar ahora <span class="fl">→</span></a>
+        <a class="bt bt-l" id="c-wa" href="#" target="_blank" rel="noopener" data-ev="cita_whatsapp" hidden>WhatsApp</a>
       </div>
+      <ul class="ayuda">
+        <li>Dinos qué servicio buscas: color, corte, keratina, spa capilar, novia…</li>
+        <li>Si tienes una foto de referencia, enséñanosla al venir.</li>
+        <li>Horario: <span class="pend">[PENDIENTE] horario que confirme Fran</span><span class="prod">pregúntanos al llamar</span>.</li>
+      </ul>
     </div>
   </div>
 </section>
-
 <section id="contacto">
   <div class="wrap">
     <div class="kick rv">Contacto</div>
     <a class="tel rv" href="tel:+34953512256">953 51 22 56</a>
     <div class="cont rv">
-      <div><h3>Dónde</h3><p>Calle Ollerías 2<br>23740 Andújar (Jaén)</p><p style="margin-top:.6rem"><a href="https://www.google.com/maps/search/?api=1&query=Calle+Oller%C3%ADas+2+23740+And%C3%BAjar" target="_blank" rel="noopener">Abrir en Google Maps →</a></p></div>
-      <div><h3>Horario</h3><p><span class="pend">Pendiente de confirmar</span></p></div>
+      <div><h3>Dónde</h3><p>Calle Ollerías 2<br>23740 Andújar (Jaén)</p><p style="margin-top:.6rem"><a href="https://www.google.com/maps?cid=1038649602864793626" target="_blank" rel="noopener">Abrir en Google Maps →</a></p></div>
+      <div><h3>Horario</h3><p><span class="pend">[PENDIENTE] horario que confirme Fran</span><span class="prod">Llámanos y te lo decimos</span></p></div>
       <div><h3>Redes</h3><p><a href="https://www.instagram.com/algopasaconfransalon/" target="_blank" rel="noopener">Instagram @algopasaconfransalon</a></p></div>
     </div>
   </div>
@@ -322,9 +334,19 @@ footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;d
 // animaciones
 (function(){
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(!window.gsap||reduce){document.querySelectorAll('.rv').forEach(function(e){e.style.opacity=1;e.style.transform='none'});return}
+  if(!window.gsap||reduce)return;
   gsap.registerPlugin(ScrollTrigger);
-  gsap.utils.toArray('.rv').forEach(function(el){gsap.to(el,{opacity:1,y:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%'}})});
+  // entrada suave solo de lo que aún está por debajo de la pantalla; nunca deja huecos en blanco
+  var vh=innerHeight;
+  gsap.utils.toArray('.rv').forEach(function(el){
+    if(el.getBoundingClientRect().top<vh)return;
+    gsap.from(el,{opacity:0,y:28,duration:.8,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 94%',once:true}});
+  });
+  // al saltar a un ancla, lo de esa sección aparece ya colocado
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){
+    var t=document.querySelector(a.getAttribute('href'));if(!t)return;
+    ScrollTrigger.getAll().forEach(function(st){var tr=st.trigger;if(st.animation&&!st.vars.scrub&&tr&&tr.nodeType===1&&(t.contains(tr)||t.compareDocumentPosition(tr)&Node.DOCUMENT_POSITION_PRECEDING)){st.animation.progress(1);st.kill()}});
+  })});
   gsap.from('.collage figure',{y:90,opacity:0,stagger:.15,duration:1.3,ease:'power3.out',delay:.2});
   gsap.from('.sello',{scale:0,rotation:-90,duration:1,ease:'back.out(1.6)',delay:.9});
   gsap.to('.c1',{yPercent:-8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
@@ -337,34 +359,26 @@ footer{border-top:1px solid var(--li);padding:2rem clamp(1.2rem,5vw,3rem) 5rem;d
 document.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){
   document.querySelectorAll('.chips button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
   document.querySelectorAll('.mosaico figure').forEach(function(f){f.hidden=b.dataset.f!=='todo'&&f.dataset.c!==b.dataset.f})})});
+// visor de fotos con enlace a su servicio
+(function(){var lb=document.getElementById("lb"),im=document.getElementById("lb-img");
+  document.querySelectorAll(".mosaico .ab").forEach(function(b){b.addEventListener("click",function(){var i=b.querySelector("img");im.src=i.src;im.alt=i.alt;document.getElementById("lb-t").textContent=b.parentNode.querySelector("figcaption").textContent;var a=document.getElementById("lb-s");a.href="#"+b.dataset.s;a.textContent="Ver "+b.dataset.sn+" →";lb.showModal()})});
+  lb.querySelector(".lb-x").onclick=function(){lb.close()};lb.addEventListener("click",function(e){if(e.target===lb)lb.close()});
+  document.getElementById("lb-s").addEventListener("click",function(){lb.close()});
+})();
 // opiniones (reales, Treatwell)
 (function(){
-  var O=[['«El trato y profesionalidad es siempre exquisita.»','María B. · reseña verificada en Treatwell'],['«Súper contenta. El trato, la calidad y los resultados. Recomendable 100&nbsp;%.»','Alejandra R. · reseña verificada en Treatwell'],['«Muy contenta tanto con el trato recibido como con el resultado final.»','Verónica · reseña verificada en Treatwell'],['«Encantada con el resultado, como siempre.»','Clienta · reseña verificada en Treatwell']];
+  var O=[['«El trato y profesionalidad es siempre exquisita.»','María B. · reseña verificada en Treatwell'],['«Súper contenta. El trato, la calidad y los resultados. Recomendable 100\u00a0%.»','Alejandra R. · reseña verificada en Treatwell'],['«Muy contenta tanto con el trato recibido como con el resultado final.»','Verónica · reseña verificada en Treatwell'],['«Encantada con el resultado, como siempre.»','Clienta · reseña verificada en Treatwell']];
   var q=document.getElementById('cita-g'),w=document.getElementById('quien'),p=document.getElementById('puntos'),i=0,t,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   O.forEach(function(o,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Opinión '+(k+1));b.onclick=function(){ir(k)};p.appendChild(b)});
   function ir(k){i=k;q.style.opacity=0;setTimeout(function(){q.textContent=O[i][0];w.textContent=O[i][1];q.style.opacity=1},250);[].forEach.call(p.children,function(b,j){b.setAttribute('aria-current',j===i)});clearInterval(t);if(!reduce)t=setInterval(function(){ir((i+1)%O.length)},6000)}
   ir(0);
 })();
-// cita: servicio + día + franja → llamada (o WhatsApp si el salón lo confirma)
+// cita: llamada directa (WhatsApp solo si Fran confirma un número)
 (function(){
-  var TEL='+34953512256',WHATSAPP='',CIERRA=[]; // CIERRA: días cerrados (0=domingo) cuando se confirme el horario
-  var S=['Color y mechas','Balayage / bronde / melting','Rubios','Corte','Lavar y peinar','Keratina','Spa capilar','Novias y eventos','Diagnóstico de color'];
-  var D=['dom','lun','mar','mié','jue','vie','sáb'],DL=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],M=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-  var e={s:null,d:null,f:null},$=function(x){return document.getElementById(x)};
-  function grupo(cont,items,attr,cb){items.forEach(function(it){var b=document.createElement('button');b.type='button';if(attr==='aria-checked')b.setAttribute('role','radio');b.setAttribute(attr,'false');b.innerHTML=it.h;b.setAttribute('aria-label',it.l||it.h);
-    b.onclick=function(){[].forEach.call(cont.children,function(x){x.setAttribute(attr,x===b?'true':'false')});cb(it.v)};cont.appendChild(b)})}
-  grupo($('c-serv'),S.map(function(s){return{h:s,v:s}}),'aria-checked',function(v){e.s=v;res()});
-  var hoy=new Date();hoy.setHours(0,0,0,0);var dias=[];for(var k=0;dias.length<21&&k<40;k++){var f=new Date(hoy);f.setDate(f.getDate()+k);if(CIERRA.indexOf(f.getDay())<0)dias.push(f)}
-  grupo($('c-dias'),dias.map(function(f){return{h:'<small>'+D[f.getDay()]+'</small><b>'+f.getDate()+'</b><small>'+M[f.getMonth()].slice(0,3)+'</small>',l:DL[f.getDay()]+' '+f.getDate()+' de '+M[f.getMonth()],v:f}}),'aria-pressed',function(v){e.d=v;res()});
-  grupo($('c-fr'),[{h:'Mañana',v:'mañana'},{h:'Tarde',v:'tarde'}],'aria-pressed',function(v){e.f=v;res()});
-  function res(){var ok=e.s&&e.d&&e.f,a=$('c-enviar');var t=ok?e.s+' · '+DL[e.d.getDay()]+' '+e.d.getDate()+' de '+M[e.d.getMonth()]+' · por la '+e.f:'Elige servicio, día y franja.';
-    $('c-res').textContent=t;a.setAttribute('aria-disabled',ok?'false':'true');
-    if(!ok){a.href='#cita';a.removeAttribute('target');return}
-    if(WHATSAPP){var n=$('c-nombre').value.trim();a.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent('Hola'+(n?', soy '+n:'')+'. Quiero pedir cita: '+t+'. ¿Hay hueco?');a.target='_blank';a.rel='noopener';a.textContent='Pedir por WhatsApp'}
-    else a.href='tel:'+TEL}
-  $('c-nombre').addEventListener('input',res);
-  $('c-enviar').addEventListener('click',function(){if(this.getAttribute('aria-disabled')!=='true'){window.dataLayer=window.dataLayer||[];dataLayer.push({event:WHATSAPP?'cita_whatsapp':'cita_llamada',servicio:e.s})}});
-})();
-</script>
+  var WHATSAPP=''; // p. ej. '34600000000' cuando Fran lo confirme
+  var wa=document.getElementById('c-wa');
+  if(WHATSAPP){wa.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent('Hola, quiero pedir cita en Algo Pasa Con Fran.');wa.hidden=false}
+  document.querySelectorAll('[data-ev]').forEach(function(a){a.addEventListener('click',function(){window.dataLayer=window.dataLayer||[];dataLayer.push({event:a.dataset.ev})})});
+})();</script>
 </body>
 </html>
